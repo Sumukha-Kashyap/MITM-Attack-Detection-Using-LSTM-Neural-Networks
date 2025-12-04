@@ -1,9 +1,9 @@
-🛡️ MITM Attack Detection Using LSTM Neural Networks
+**🛡️ MITM Attack Detection Using LSTM Neural Networks**
 
 A deep learning–based security model for real-time Man-in-the-Middle (MITM) attack detection using LSTM neural networks.
 This project preprocesses network traffic, generates time-series sequences, handles class imbalance using SMOTE, and trains a robust LSTM model to classify malicious vs. benign traffic.
 
-🚀 Features
+**🚀 Features**
 
 Time-series modeling of network packets
 
@@ -19,14 +19,14 @@ Precision, Recall, and F1-Score metrics
 
 Early stopping & best-model checkpointing
 
-📁 Project Structure
+**📁 Project Structure**
 MITM-LSTM-Detection/
 │-- final_cleaned_filtered_mim_data.csv
 │-- best_model.keras
 │-- main.py (your code)
 │-- README.md
 
-📦 Tech Stack
+**📦 Tech Stack**
 
 Python
 
@@ -40,7 +40,7 @@ Imbalanced-Learn (SMOTE)
 
 Matplotlib & Seaborn
 
-📊 Dataset
+**📊 Dataset**
 
 This project expects a preprocessed CSV file named:
 
@@ -54,18 +54,18 @@ label (0 = benign, 1 = MITM attack)
 
 All other columns are treated as features.
 
-⚙️ Installation
-1️⃣ Clone the repository
+**⚙️ Installation**
+***1️⃣ Clone the repository***
 git clone https://github.com/<username>/MITM-LSTM-Detection.git
 cd MITM-LSTM-Detection
 
-2️⃣ Install dependencies
+***2️⃣ Install dependencies***
 pip install -r requirements.txt
 
 
 (If requirements.txt does not exist, install manually using the list in the code.)
 
-▶️ Running the Project
+**▶️ Running the Project**
 Execute the training script:
 python main.py
 
@@ -84,7 +84,7 @@ Saving best model
 
 Evaluation & visualization
 
-🧠 Model Architecture
+**🧠 Model Architecture**
 Input (Time Steps × Features)
 │
 ├── LSTM (50, return_sequences=True)
@@ -97,7 +97,7 @@ Input (Time Steps × Features)
 Loss Function: Binary Crossentropy
 Optimizer: Adam
 
-📈 Visualizations Generated
+**📈 Visualizations Generated**
 ✔️ Training vs Validation Loss
 ✔️ Training vs Validation Accuracy
 ✔️ Confusion Matrix Heatmap
@@ -105,7 +105,7 @@ Optimizer: Adam
 
 These help monitor model performance and diagnose overfitting/underfitting.
 
-🧪 Evaluation Metrics
+**🧪 Evaluation Metrics**
 
 The script prints:
 
@@ -121,7 +121,7 @@ Confusion Matrix
 
 These are essential for assessing attack-detection reliability.
 
-📌 How It Works (Summary)
+**📌 How It Works (Summary)**
 
 Load dataset
 
@@ -139,7 +139,7 @@ Train LSTM with early stopping & checkpoint
 
 Evaluate & visualize performance
 
-🛠️ Future Enhancements
+**🛠️ Future Enhancements**
 
 Real-time packet sniffing & live detection
 
@@ -149,7 +149,7 @@ Model quantization for edge-device performance
 
 Integration with SIEM tools for threat intelligence
 
-🤝 Contributing
+**🤝 Contributing**
 
 Contributions are welcome!
 
@@ -161,14 +161,15 @@ Commit your changes
 
 Submit a pull request
 
-📄 License
+**📄 License**
 
 This project is open-source under the MIT License.
 
-🙌 Acknowledgements
+**🙌 Acknowledgements**
 
 TensorFlow/Keras documentation
 
 Imbalanced-learn for SMOTE
 
 Scikit-learn evaluation utilities
+
